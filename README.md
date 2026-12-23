@@ -2,13 +2,13 @@
 
 A 3-page interactive Power BI report analyzing the performance of a retail store chain.
 
-## 1. Data Source
+## 📊 Data Source
 
 * **Kaggle Dataset:** [Retail Sales Dataset](https://www.kaggle.com/datasets/buharishehu/retail-sales-dataset)
 * A synthetic dataset simulating a retail business environment, capturing customer purchases across multiple stores and product categories. Designed for practicing data modeling, DAX calculations, and dashboard creation in Power BI.
 * Includes 4 tables: `Transactions`, `Customers`, `Products`, and `Stores`.
 
-## 2. Business Questions
+## ❓ Business Questions
 
 * Which products and categories drive the most sales and profit?
 * What is the trend of sales over time (monthly/quarterly/yearly)?
@@ -17,7 +17,7 @@ A 3-page interactive Power BI report analyzing the performance of a retail store
 * What is the average order value and customer lifetime value?
 * How do discounts affect revenue?
 
-## 3. Report Structure
+## 🗂️ Report Structure
 
 ### 1. Executive Overview
 
@@ -49,9 +49,13 @@ A 3-page interactive Power BI report analyzing the performance of a retail store
 
 *All pages include key insights and recommendations.*
 
-![Page 1 - Executive Overview](image_page1) ![Page 2 - Revenue, Profit & Discount Impact](image_page2) ![Page 3 - Customer Insights](image_page3)
+![Page 1 - Executive Overview](page1.png) 
 
-## 4. Key Insights
+![Page 2 - Revenue, Profit & Discount Impact](page2.png) 
+
+![Page 3 - Customer Insights](page3.png)
+
+## 💡 Key Insights
 
 * **Sales Trend Over Time:** Monthly revenue remained steady between **\~\$0.5M** and **\$0.7M**, peaking in **April 2025**. Full-quarter revenue grew from **\$1.80M** (`2023 Q4`) to a peak of **\$2.02M** (`2025 Q2`), driven by higher transaction volume (**658**). *(Partial first/last months are excluded from the trend line; `2023 Q3` and `2025 Q3` are partial quarters.)*
 * **Top-Performing Regions:** **East** leads revenue at **\~\$5.6M** (nearly double West, North, or South). However, **West** delivers the highest profitability at **27.53%** profit margin, outperforming **East** (**26.75%**), **North** (**26.54%**), and **South** (**26.17%**).
@@ -63,7 +67,7 @@ A 3-page interactive Power BI report analyzing the performance of a retail store
 * **City:** Low concentration risk across **200** cities; top 10 sit between **\$97K** and **\$117K** (**Lake Dawn** leads at **\~0.8%**).
 * **Simple Customer Lifetime Value:** Averages **\$71,510**, peaking in **55–64** (**\$74,283**) and dipping in **65+** (**\$67,567**), driven mainly by **Average Transaction Value** differences (**\$2,925** vs. **\$2,758**).
 
-## 5. Recommendations
+## 🎯 Recommendations
 
 * Audit product mix and discounting in the **West** region and apply those practices to **East** to lift overall profit margins.
 * Investigate store-level capacity and local demand in **West**, **North**, and **South** to reduce over-reliance on **East**.
@@ -72,7 +76,7 @@ A 3-page interactive Power BI report analyzing the performance of a retail store
 * Prioritize retention in **55–64** to protect the highest-value cohort and test replicating their high-ticket product mix with **35–54** shoppers.
 * Lift value in the **65+** age group and grow headcount in the **18–34** cohort.
 
-## 6. Technical
+## 🛠️ Technical Implementation
 
 ### 1. Data Cleaning and Preparation
 
@@ -137,8 +141,4 @@ ADDCOLUMNS(
 * **Key Hygiene:** Foreign keys in `Sales` are hidden from Report View to prevent slicing errors.
 * Measures are kept in a separate, unconnected `Measures Table`.
 
-![Star Schema](star_schema_image)
-
-### 7. Rationale for the Selection of Visuals
-
-* *\[Add visual selection notes here if desired\]*
+![Star Schema](schema.png)
